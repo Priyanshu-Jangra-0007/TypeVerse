@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hangman Game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypeVerse Hangman Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Blurred background video -->
+  <video id="bg-video" autoplay muted loop>
+    <source src="game.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Instruction Page -->
+  <div id="instruction-page" class="instruction-overlay">
+    <div class="instruction-content">
+      <h1>Hangman Rules and Instructions</h1>
+      <p>Most people would have played the game Hangman when they were kids as a fun way of learning words and improving spelling. Now anyone can play our online hangman game at any time from anywhere with an internet connection.</p>
+
+      <h2>Starting a Game of Hangman:</h2>
+      <p>When you open this site, a game is ready with default settings. Start a new game anytime by clicking 'New Game'.</p>
+
+      <h2>Game Settings:</h2>
+      <ul>
+        <li>Select a vocabulary theme (e.g., Animals, Countries).</li>
+        <li>Select difficulty: Easy (7 guesses), Normal (6), Hard (5).</li>
+      </ul>
+
+      <h2>How to Play:</h2>
+      <p>The aim is to guess the hidden word one letter at a time. Each correct guess reveals letters in the word. Each wrong guess brings the hangman closer to being hanged. If you guess the word before it's too late, you win!</p>
+
+      <h2>Hangman Solver:</h2>
+      <p>If stuck, use a hangman solver by entering known characters to get possible word suggestions.</p>
+
+      <button id="start-game-btn" class="btn btn-blue">Start Game</button>
+    </div>
+  </div>
+
+  <!-- Game Section -->
+  <section class="game-fullscreen">
+    <div class="hangman-container">
+      <canvas id="canvas"></canvas>
+      <div id="options-container"></div>
+      <div id="user-input-section"></div>
+
+      <!-- Gameplay Buttons: Exit and Reload -->
+      <div class="game-actions" id="game-action-buttons">
+        <button class="btn btn-green" id="reload-game-button"> Reload</button>
+        <button class="btn btn-purple" id="exit-game-button"><a href="../challanges.html"> Exit</a></button>
+      </div>
+
+      <div id="new-game-container" class="new-game-popup hide">
+        <div id="result-text"></div>
+        <div class="popup-buttons">
+          <br>
+          <button id="new-game-button" class="btn btn-green"> New Game</button>
+          <button id="exit-button" class="btn btn-purple"> <a href="../challanges.html"> Exit</a></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
